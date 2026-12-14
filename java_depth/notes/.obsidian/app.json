@@ -1,0 +1,6 @@
+{
+  "newLinkFormat": "shortest",
+  "attachmentFolderPath": "./",
+  "promptDelete": false,
+  "newFileLocation": "current"
+}
